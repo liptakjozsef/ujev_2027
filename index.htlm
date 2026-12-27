@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boldog Új Évet! 🥂✨</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #1b2838 0%, #090a0f 100%);
+    color: #fff8dc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 30px 15px;
+  }
+  h1 {
+    font-size: 36px; color: #ffd700; margin-bottom: 10px;
+    text-shadow: 0 0 18px rgba(255, 215, 0, 0.6);
+  }
+  .alcim {
+    font-size: 18px; color: #e6dec8; max-width: 520px;
+    line-height: 1.5; margin-bottom: 35px;
+  }
+  .kartyak {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px; width: 100%; max-width: 780px;
+  }
+  .kartya {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 215, 0, 0.35);
+    border-radius: 16px; padding: 22px 18px;
+    text-decoration: none; color: #fff8dc;
+    transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  }
+  .kartya:hover {
+    transform: translateY(-5px);
+    border-color: #ffd700;
+    background: rgba(255, 215, 0, 0.12);
+  }
+  .ikon { font-size: 38px; margin-bottom: 10px; display: block; }
+  .kartya h2 { font-size: 20px; color: #ffd700; margin-bottom: 6px; }
+  .kartya p { font-size: 14px; color: #d6ceb8; line-height: 1.4; }
+  footer {
+    margin-top: 40px; font-size: 13px; color: rgba(255, 255, 255, 0.45);
+  }
+</style>
+</head>
+<body>
+
+  <h1>🥂 Boldog Új Évet! ✨</h1>
+  <p class="alcim">Válaszd ki a neked szóló újévi üdvözletet!</p>
+
+  <div class="kartyak">
+    <a class="kartya" href="https://github.io">
+      <span class="ikon">🍷✨</span>
+      <h2>Nyárádi Üdvözlet</h2>
+      <p>Boroshordóval, csillagszóróval és helyi színórával.</p>
+    </a>
+
+    <a class="kartya" href="https://github.io">
+      <span class="ikon">🗻🎍</span>
+      <h2>Japán Üdvözlet (新年)</h2>
+      <p>Fudzsi-san, omlett tekercsek és Phnom Penh-i idő.</p>
+    </a>
+
+    <a class="kartya" href="https://github.io">
+      <span class="ikon">🇰🇭🥂</span>
+      <h2>Kambodzsai–Francia</h2>
+      <p>Amok étel, khmer számok és párizsi pontos idő.</p>
+    </a>
+
+    <a class="kartya" href="https://github.io">
+      <span class="ikon">☀️🐾</span>
+      <h2>Napfény és 3D Cica</h2>
+      <p>Saját 3D-s Napocskával és körbeforgatható cicával.</p>
+    </a>
+  </div>
+
+  <footer>Készítette: Lipták József • 2026–2027</footer>
+
+</body>
+</html>
